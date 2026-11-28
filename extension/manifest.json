@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitLocalize discussion freeze fix",
+  "version": "0.2.0",
+  "description": "Stops the GitLocalize editor from freezing on discussions with thousands of segment_ids, and shows the Delete menu on every thread so you can try deleting it.",
+  "content_scripts": [
+    {
+      "matches": ["https://gitlocalize.com/repo/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
